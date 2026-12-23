@@ -1,5 +1,5 @@
 // 1
-public class MoMoWallet {
+public class MoMoWallet{
     private String ownerName;
     private final String phoneNumber;
     private String pin;
