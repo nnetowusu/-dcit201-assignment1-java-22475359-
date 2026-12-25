@@ -1,4 +1,5 @@
-// 1
+// Nana-Nhyira Ennepa Owusu(22475359)
+// Sub-question 1
 public class MoMoWallet{
     private String ownerName;
     private final String phoneNumber;
