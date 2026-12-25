@@ -1,4 +1,5 @@
-// 6
+// Nana-Nhyira Ennepa Owusu(22475359)
+// Sub-question 6
 public class PushNotification extends Notification{
     public PushNotification(String recipient, String message) {
         super(recipient, message);
