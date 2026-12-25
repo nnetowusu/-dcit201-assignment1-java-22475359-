@@ -1,4 +1,5 @@
-// 1
+// Nana-Nhyira Ennepa Owusu(22475359)
+// Sub-question 1
 public abstract class Notification {
     private final String recipient;
     private final String message;
@@ -18,7 +19,8 @@ public abstract class Notification {
     public abstract String getChannel();
     public abstract boolean isValidRecipient();
     public abstract double getCost();
-    // 2
+
+// Sub-question 2
     public final String send(){
         if(!isValidRecipient()){
             return "FAILED [" + getChannel() +"]: Invalid Recipient '"+recipient+ "'";
