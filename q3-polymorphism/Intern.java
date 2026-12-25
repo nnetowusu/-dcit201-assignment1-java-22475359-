@@ -1,4 +1,5 @@
-// 5
+// Nana-Nhyira Ennepa Owusu(22475359)
+// Sub-question 5
 public class Intern extends Employee{
     private static final double STIPEND = 1200.0;
 
