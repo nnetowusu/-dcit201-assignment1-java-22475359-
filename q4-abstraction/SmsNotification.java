@@ -1,4 +1,5 @@
-// 4
+// Nana-Nhyira Ennepa Owusu(22475359)
+// Sub-question 4
 public class SmsNotification extends Notification implements Schedulable{
     private static final double SMS_COST = 0.05;
     private static final int SEGMENT_LENGTH = 160;
