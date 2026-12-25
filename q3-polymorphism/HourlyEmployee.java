@@ -1,4 +1,5 @@
-// 3
+// Nana-Nhyira Ennepa Owusu(22475359)
+// Sub-question 3
 public class HourlyEmployee extends Employee{
     private double hourlyRate;
     private double hoursWorked;
