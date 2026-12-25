@@ -1,3 +1,4 @@
+// Nana-Nhyira Ennepa Owusu(22475359)
 public class WalletTest {
     public static void main(String[] args){
         // Testing
