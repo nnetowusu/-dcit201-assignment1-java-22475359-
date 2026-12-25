@@ -1,4 +1,5 @@
-// 6
+// Nana-Nhyira Ennepa Owusu(22475359)
+// Sub-question 6
 public class Payroll {
     // a
     public static double totalPayroll(Employee[] staff){
