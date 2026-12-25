@@ -1,4 +1,5 @@
-// 1
+// Nana-Nhyira Ennepa Owusu(22475359)
+// Sub-question 1
 public class Employee {
     private String name;
     private String staffId;
@@ -21,8 +22,7 @@ public class Employee {
     public String getRole(){
         return "Salaried";
     }
-    // 2
-
+// Sub-question 2
     @Override
     public String toString() {
         return "Employee{" +
