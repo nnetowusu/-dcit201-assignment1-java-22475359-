@@ -1,4 +1,5 @@
-// 5
+// Nana-Nhyira Ennepa Owusu(22475359)
+// Sub-question 5
 public class EmailNotification extends Notification implements Schedulable{
     private String scheduledTime;
 
