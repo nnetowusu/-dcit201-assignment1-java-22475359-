@@ -1,5 +1,6 @@
+// Nana-Nhyira Ennepa Owusu(22475359)
 public class Vehicle {
-    // 1
+// Sub-question 1
     private final String registrationNumber;
     private final int capacity;
     protected double baseFare;
@@ -17,7 +18,7 @@ public class Vehicle {
     public final int getCapacity(){
         return capacity;
     }
-    // 2
+// Sub-question 2
     public double calculateFare(double km){
         return baseFare + RATE_PER_KM * km;
     }
