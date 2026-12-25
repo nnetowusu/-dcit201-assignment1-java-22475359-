@@ -1,4 +1,4 @@
-// Nana-Nhyira Ennepa Owusu(22475359)
+// Nana-Nhyira Ennepa Owusu(22475359).
 // Sub-question 4
 public class CommissionEmployee extends Employee{
     private double baseSalary;
