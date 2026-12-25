@@ -1,4 +1,5 @@
-// 4
+// Nana-Nhyira Ennepa Owusu(22475359)
+// Sub-question 4
 public class Taxi extends Vehicle{
     private boolean airConditioned;
 
