@@ -1,4 +1,5 @@
-//6
+// Nana-Nhyira Ennepa Owusu(22475359)
+// Sub-question 6
 public class VipBus extends IntercityBus{
     boolean hasWifi;
 
