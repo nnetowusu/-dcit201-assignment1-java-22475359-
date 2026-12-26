@@ -5,7 +5,7 @@ a) your full name and student ID;
 b) the link to your public repository;
  https://github.com/nnetowusu/-dcit201-assignment1-java-22475359-.git
 c) how to run each question;
-Each question can be run by cloning the repository onto a local device,opening the code in a Java supported IDE and running the "main" test file.
+Each question can be run by cloning the repository onto a local device,opening the code in a Java supported IDE and running the "main" test files of each source root folder.
 d) a copy of the output of each question;
 # Question 1 output
    Valid deposit? : true | New balance: 8000.0
